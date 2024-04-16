@@ -29,4 +29,39 @@ You may also configure Web Link buttons for the prop.
 
 <img width="760" alt="MobileLanding_-_Roomful_Project_-_WebGL_-_Unity_2021_3_21f1_Personal__Personal___Metal_" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/aeeb7daa-fff3-45cc-882f-0ce4e33823b3">
 
+## Tokenization
+In addition to the plain text that you may put inside the Title, Description, and Link button title fields, you can also use tokens. The following tokens are currently available:
+
+* DataBoundUser.FirstName
+* My-or-DataBoundUser.FirstName
+* DataBoundUser.FullName
+* My-or-DataBoundUser.FirstName
+* User.FirstName
+* User.LastName
+* User.FullName
+* Room.Name
+* Room.Description
+* Room.Alias
+
+### Sample
+Let's update our prop title and description using tokens.
+
+<img width="422" alt="Notification_Center" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/a755199e-7672-4010-9180-20f1c7c28301">
+
+**The Result:**
+
+<img width="198" alt="Notification_Center" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/499a28ad-67d5-4658-8d09-741ec96373a7">
+
+## Internal URLs
+Link buttons may also contain internal URLs. The internal URL should start with `roomful://` scheme. This allows you to trigger any Roomful action that supports the URL. As an example let's say, I'd like by link button to go to another prop when I click it. To accomplish it I will use the following URL: `roomful://room/txxmv01xxr98s5/prop/kv9g93z82t5b6z/`
+
+<img width="427" alt="MobileLanding_-_Roomful_Project_-_WebGL_-_Unity_2021_3_21f1_Personal__Personal___Metal_" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/26aa8787-6c67-427b-b52e-c81a3d108918">
+
+As a result, we will now have **Go To Prop** button that will move us to another prop when clicked.
+
+<img width="751" alt="MobileLanding_-_Roomful_Project_-_WebGL_-_Unity_2021_3_21f1_Personal__Personal___Metal_" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/d0c1977f-07b4-48c4-a149-d6060087d1f5">
+
+### Append URL
+In addition instead of replacing the current URL, we may also append the current internal URL. for that we will need to us `+` after the  `roomful://` scheme. 
+For example: `roomful://+set-personal-room-tunnel`
 
