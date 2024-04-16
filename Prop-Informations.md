@@ -65,3 +65,26 @@ As a result, we will now have **Go To Prop** button that will move us to another
 In addition instead of replacing the current URL, we may also append the current internal URL. for that we will need to us `+` after the  `roomful://` scheme. 
 For example: `roomful://+set-personal-room-tunnel`
 
+
+## Room Tunnel
+Room tunnel setup action may be triggered by appending the internal URL with the following keys:
+
+* set-personal-room-tunnel
+* set-general-room-tunnel
+
+For example: `roomful://+set-personal-room-tunnel`
+
+### SendVerus URL
+In the VeluVerse network, we can also use the Interna URL to display the Send Verus dialog. Following keys are available:
+
+* `verus-send-to-user` - Send verus by Roomful user ID.
+* `verus-send-to-id` - Send verus by Verus user Identity
+* `verus-amount` - Specify the amount to send. If the amount is not specified a dialog will appear where user can choose an amount manually.
+* `verus-default-amount` - The default amount that will be used in the Verus coins send pop-up.
+
+### SendVerus Samples
+* `roomful://+verus-send-to-user/fc0xwxmxpnz80v/verus-amount/20`  - Send to Roomful user exactly 20 Verus. No option to change the amount. User will see the QR code to send money as soon as the buttons is pressed.
+
+* `roomful://+verus-send-to-id/stan.ValuId.VRSC/verus-default-amount/35` - Send to Verus Id 35 Verus coins with the option to modify the amount.
+* `roomful://+verus-send-to-id/stan.ValuId.VRSC` - Send to Verus Id. The amount must be specified in the dialogue.
+
