@@ -85,6 +85,14 @@ In the VeluVerse network, we can also use the Interna URL to display the Send Ve
 ### SendVerus Samples
 * `roomful://+verus-send-to-user/fc0xwxmxpnz80v/verus-amount/20`  - Send to Roomful user exactly 20 Verus. No option to change the amount. User will see the QR code to send money as soon as the buttons is pressed.
 
-* `roomful://+verus-send-to-id/stan.ValuId.VRSC/verus-default-amount/35` - Send to Verus Id 35 Verus coins with the option to modify the amount.
 * `roomful://+verus-send-to-id/stan.ValuId.VRSC` - Send to Verus Id. The amount must be specified in the dialogue.
+
+
+* `roomful://+verus-send-to-id/stan.ValuId.VRSC/verus-default-amount/35` - Send to Verus Id 35 Verus coins with the option to modify the amount.
+
+<img width="1000" alt="MyRoom1___Roomful_🔊" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/fd17fe00-69df-4a4f-9132-3b811e063fd9">
+
+
+
+
 
