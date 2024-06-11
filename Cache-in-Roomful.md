@@ -35,9 +35,9 @@ Implemented inside the `IRoomService`, based on `RequiredAssetsList`. **Currentl
 * Save entire room assets to enable us to go back to the room almost instantly.
 
 **Add:**
-When the room is loaded all the room assets are stored in the cache and located on the Room scene.
+* When the room is loaded all the room assets are stored in the cache and located on the Room scene.
 
 **Clear:**
-Based on a number of rooms configured to save, unmatched assets will be unloaded.
+* Based on a number of rooms configured to save, unmatched assets will be unloaded.
 
 
