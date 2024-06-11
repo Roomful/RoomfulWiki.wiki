@@ -40,4 +40,21 @@ Implemented inside the `IRoomService`, based on `RequiredAssetsList`. **Currentl
 **Clear:**
 * Based on a number of rooms configured to save, unmatched assets will be unloaded.
 
+## Textures Cache
+See cache implementation inside `Textures.cs`.
+* The main entry point is `void GetThumbnail(IResource res, ThumbnailSize size, Action<Texture2D> callback)`
+* We only keep the biggest requested size in the cache using the `ContentId` as the key.
+* If the `IResource` has an external image download URL `ThumbnailWebURL` then `size` is ignored.
+* If cache already contains a bigger texture size than requested, it will return a bigger size.
+* If a bigger texture size is added to the cache, the smaller texture size will be removed and `OnResourceImageUpdated` event is triggered, prompting all Texture users to update the used texture to the new one.
+
+**Add:**
+* Once a new Resource Thumbnail is requested it will be stored in the cache.
+* It's also possible to forcefully assign the thumbnails to the content id.
+
+**Clear:**
+* Right now only Resources with the tag `Room` is destroyed when the room is unloaded.
+
+
+
 
