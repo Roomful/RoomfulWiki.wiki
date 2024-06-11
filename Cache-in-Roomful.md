@@ -13,16 +13,16 @@ User cache is implemented under the `IUsersService` service.  The cache contains
 * The cache is only cleared during the **Logout** or **Network Switch**.
 
 
-## Users 2D Avatars Cache
-Implemented under the `IUsersService` service.  The cache contains `Texture2D` objects stored in the map using **user id** as the key. The `Resources` cache can not applied here, since we are using the new server API that gives us avatar texture without representing it as the Roomful `Resource`.
+## Users 2D Avatars  & Room Icons Cache
+Implemented under the `IUsersService` and `IRoomService` services respectively.  The cache contains `Texture2D` objects stored in the map using **object id** as the key. The `Resources` cache can not applied here, since we are using the new server API that gives us avatar texture without representing it as the Roomful `Resource`.
 
 **Purpose:**
 * Minimize the amount of requests sent to the server side.
-* Speed up avatar loading.
-* Force other implementations to reuse already loaded avatars, and prevent accidental downloading of the same avatar a few times to reduce memory footprint.
+* Speed up textures loading.
+* Force other implementations to reuse already loaded textures, and prevent accidental downloading of the same texture a few times to reduce memory footprint.
 
 **Add:**
-* Every time a user avatar is requested - it will be added to the cache.
+* Every time an object is requested - it will be added to the cache.
 
 **Clear:**
 * The cache is only cleared during the **Logout** or **Network Switch**.
