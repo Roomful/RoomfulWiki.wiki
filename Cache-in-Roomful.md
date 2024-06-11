@@ -26,3 +26,18 @@ Implemented under the `IUsersService` and `IRoomService` services respectively. 
 
 **Clear:**
 * The cache is only cleared during the **Logout** or **Network Switch**.
+
+## Room Assets Cache
+Implemented inside the `IRoomService`, based on `RequiredAssetsList`. **Currently hardcoded to save 2 rooms.**
+
+**Purpose:**
+* Significantly speed up room loading if the new room contains the same assets as the room we are currently in.
+* Save entire room assets to enable us to go back to the room almost instantly.
+
+**Add:**
+When the room is loaded all the room assets are stored in the cache and located on the Room scene.
+
+**Clear:**
+Based on a number of rooms configured to save, unmatched assets will be unloaded.
+
+
