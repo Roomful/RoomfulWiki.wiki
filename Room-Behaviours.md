@@ -41,7 +41,8 @@ This behaviour perfectly fits for quick meetings around the table. User just tak
 This behaviour created to maintain school or universily class needs. To make this mode work each student should exist in at least one class (Hub that creaed from Group with type class) and teacher should has ownership of classrooms. When student joins classroom - automatically joins special Hub created from users' Classroom template, when teacher joins - allowed to choose if more than one class managed by this person (otherwise also automatically joins same Hub as students).
 
 ## Karaoke
-Great oportunity to spend fun time by singing songs with friends or random peolple. To make this behaviour work we need a molderator (owner of the room) that will moderate the process of singer and song selection. Singer choosed by moderator selects he song and start singing, other users listen to his vocal and react with emotions.
+Great oportunity to spend fun time by singing songs with friends or random peolple. To make this behaviour work we need to create a Group and invite other users there. Group owner will moderate the process(start or stop Karaoke videochat, select singer etc). Singer choosed by moderator selects the song and starts singing, other users listen to his vocal and react with emotions.
+If any Hub created from Group where user invited is active - user will automatically joins it, but if more than 1 - user can manually join. If user participates in public Hub - anybody can start Karaoke videochat.
 <img width="1000" src="https://github.com/Roomful/RoomfulWiki/assets/66057791/61248bec-d1b1-40dc-9278-d1c71520e9f0">
 
 ## Spatial Audio
