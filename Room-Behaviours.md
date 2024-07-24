@@ -50,3 +50,12 @@ The most new behaviour that allows to have a voice chat with any user in Hub wit
 
 ## Webinar
 The name of this behaviour talks for itself. It's very close to the Classic mode, but when Room Chat starts also stream starts and any user from any Hub can watch it withlout joining videochat.
+
+## Speed Dating
+Perfect mode for quick inerviews between Recruiters and Candidates with 2, 5 or 10 min rounds. Candidates automatically shuffle between Recruiters and take places in front of opponent during active Speed Dating round. When rounds are over or it's a break round, candidate joins Public Room videochat.
+
+How to become a recruiter
+To become a Recruiter - open Groups window and create a Group with type Recruiters and name to represent the Group, add other recruiters on demand. Press "Go In" to join Hub of just created Group. Wait for candidates that will join the Hub to make Speed Dating rounds. When enough amount of people will be in the Hub - click "Start Dating" and Match will be started.
+
+How to become a candidate
+Join any room that has Speed Dating, when user enters the room - "Hubs" view appears on the left with all available Hubs where people communicate. Choose Hub with desired company name and join Public Room Chat. Wait till the next Speed Dating match. User will join it automatically and will make interview rounds with different recruiters. When Match is finished - everybody return to Public Room Chat again (to the start of the cycle).
