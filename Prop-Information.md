@@ -29,6 +29,11 @@ You may also configure Web Link buttons for the prop.
 
 <img width="760" alt="MobileLanding_-_Roomful_Project_-_WebGL_-_Unity_2021_3_21f1_Personal__Personal___Metal_" src="https://github.com/Roomful/RoomfulWiki/assets/12031497/aeeb7daa-fff3-45cc-882f-0ce4e33823b3">
 
+
+ADD NEW WAY OF OPENING APP..
+
+
+
 ## Tokenization
 In addition to the plain text that you may put inside the Title, Description, and Link button title fields, you can also use tokens. The following tokens are currently available:
 
